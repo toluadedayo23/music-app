@@ -1,0 +1,6 @@
+### Get All Users
+GET http://localhost:3000/users
+
+### Get User By API Key
+GET http://localhost:3000/users/api-key
+X-API-KEY: 99641d6b-3454-41ea-8b43-936b3f6786fb

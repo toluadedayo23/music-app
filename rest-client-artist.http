@@ -1,0 +1,25 @@
+### Signup user
+
+POST http://localhost:3000/auth/signup
+Content-Type: application/json
+
+{
+    "firstName": "Martin",
+    "lastName": "Garrix",
+    "email": "martingarrix@gmail.com",
+    "password": "123456"
+}
+
+### Signup Artist
+POST http://localhost:3000/auth/signup/artist
+Content-Type: application/json
+
+{
+    "firstName": "Shawn",
+    "lastName": "Carter",
+    "email": "Shawncarter@gmail.com",
+    "password": "123456"
+}
+
+### Fetch All Artists
+GET http://localhost:3000/artists

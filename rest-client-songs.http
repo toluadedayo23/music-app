@@ -1,0 +1,66 @@
+GET http://localhost:3000
+
+### Fetch All Songs
+GET http://localhost:3000/songs
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI2OTMyNmE4M2M4NzY1M2Y2NDk2M2ZkMjYiLCJlbWFpbCI6ImpvaG4xMkBnbWFpbC5jb20iLCJyb2xlIjoiQ1VTVE9NRVIiLCJmaXJzdE5hbWUiOiJKb2huIiwibGFzdE5hbWUiOiJQZXRlciIsImlhdCI6MTc2NjA0ODIzOCwiZXhwIjoxNzY2MDUxODM4fQ.EJniV4aEFssF01AF4RkHH_Lzj1qq1LqXVpu2rmfK4Gg
+### Create a New Song
+POST http://localhost:3000/songs
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOjYsImVtYWlsIjoia2VuZHJpY2tsYW1hckBnbWFpbC5jb20iLCJpczJGQVBlbmRpbmciOnRydWUsImlhdCI6MTc2MTkwNjE1OSwiZXhwIjoxNzYxOTA2NDU5fQ.az5IMevK8m25KsvOWCcTTG4VPFa2OaM_2nILrfmlfao
+Content-Type: application/json
+
+{
+  "title": "Headlines",
+  "artists": [3],
+  "releasedDate": "2010-09-20",
+  "duration": "04:08"
+}
+
+### Create a New Song
+POST http://localhost:3000/songs
+Content-Type: application/json
+
+{
+  "title": "Sing about me, I'm dying of thirst",
+  "artists": [2],
+  "releasedDate": "2011-10-31",
+  "duration": "03:45"
+}
+
+### Create a New Song
+POST http://localhost:3000/songs
+Content-Type: application/json
+
+{
+  "title": "The Recipe",
+  "artists": [2],
+  "releasedDate": "2011-11-02",
+  "duration": "04:02"
+}
+
+### Update a Song
+PUT http://localhost:3000/songs/19
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOjcsImVtYWlsIjoiYXVicmV5Z3JhaGFtQGdtYWlsLmNvbSIsInJvbGUiOiJBUlRJU1QiLCJmaXJzdE5hbWUiOiJBdWJyZXkiLCJsYXN0TmFtZSI6IkdyYWhhbSIsImlhdCI6MTc2MTg0MDIxMiwiZXhwIjoxNzYxODQzODEyfQ.Zc6UwE328h3QqxDDbgNDXKhIIhLfrBbe_mz5-a-y1bs
+Content-Type: application/json
+
+{
+"title": null,
+"artists": [],
+"releasedDate" : null,
+"duration" :"04:28",
+"lyrics": null
+}  
+
+### Update a Song
+PUT http://localhost:3000/songs/7 
+Content-Type: application/json
+
+{
+"title": null,
+"artists": [],
+"releasedDate" : null,
+"duration" :null,
+"lyrics": "We gon be alright! We gon be alright!! We gon be alright!!!"
+}  
+
+### Delete a Song
+DELETE http://localhost:3000/songs/18

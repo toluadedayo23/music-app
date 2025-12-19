@@ -1,0 +1,19 @@
+### initiate 2fa
+POST http://localhost:3000/two-factor/initiate
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOjYsImVtYWlsIjoia2VuZHJpY2tsYW1hckBnbWFpbC5jb20iLCJyb2xlIjoiQVJUSVNUIiwiZmlyc3ROYW1lIjoiS2VuZHJpY2siLCJsYXN0TmFtZSI6IkxhbWFyIiwiaWF0IjoxNzYyMjk0MzYyLCJleHAiOjE3NjIyOTc5NjJ9._7KLEbvn0DisCX2dwMIODrAQaDycRSFlNHPwCzV93Wc
+Content-Type: application/json
+
+
+### confirm 2fa
+POST http://localhost:3000/two-factor/confirm
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOjQsImVtYWlsIjoiam9objEyQGdtYWlsLmNvbSIsInJvbGUiOiJDVVNUT01FUiIsImZpcnN0TmFtZSI6IkpvaG4iLCJsYXN0TmFtZSI6IlBldGVyIiwiaWF0IjoxNzYxOTE4MjI0LCJleHAiOjE3NjE5MjE4MjR9.N9sCg4gfW-QF5JBfvCNziGjKThRgorBLEsLB23j21qc
+Content-Type: application/json
+
+{
+    "code": "302217"
+}
+
+### disable 2fa
+DELETE  http://localhost:3000/two-factor/disable
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOjQsImVtYWlsIjoiam9objEyQGdtYWlsLmNvbSIsInJvbGUiOiJDVVNUT01FUiIsImZpcnN0TmFtZSI6IkpvaG4iLCJsYXN0TmFtZSI6IlBldGVyIiwiaWF0IjoxNzYxOTE4NTA4LCJleHAiOjE3NjE5MjIxMDh9.pLWJ1_2soNS-ks2K1eH-ZzyFOHkY7MRP52sxO7jVGoY
+Content-Type: application/json
