@@ -28,7 +28,6 @@ async function bootstrap() {
   const configService = app.get(ConfigService);
   const port = configService.get<number>('server.port');
 
-  console.log(configService.get<string>('nodeEnv'));
 
   if(configService.get<string>('nodeEnv') !== 'production') {
     setupSwagger(app);
