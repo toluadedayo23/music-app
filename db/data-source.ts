@@ -1,9 +1,10 @@
-import { ConfigModule, ConfigService } from '@nestjs/config';
-import { TypeOrmModuleAsyncOptions, TypeOrmModuleOptions } from '@nestjs/typeorm';
-import { config } from 'dotenv';
+import * as dotenv from 'dotenv';
 import { DataSource } from 'typeorm';
 import { SnakeNamingStrategy } from 'typeorm-naming-strategies';
-config();
+
+dotenv.config({
+  path: `.env.${process.env.NODE_ENV || 'development'}`,
+});
 
 export const AppDataSource = new DataSource({
   namingStrategy: new SnakeNamingStrategy(),
@@ -17,20 +18,3 @@ export const AppDataSource = new DataSource({
   migrations: ['dist/db/migrations/*.js'],
   synchronize: false,
 });
-
-export const TypeOrmAsyncConfig: TypeOrmModuleAsyncOptions = {
-  imports: [ConfigModule],
-  inject: [ConfigService],
-  useFactory: async (config: ConfigService): Promise<TypeOrmModuleOptions> => ({
-    type: config.get<'postgres'>('database.type'),
-    host: config.get<string>('database.host'),
-    port: config.get<number>('database.port'),
-    username: config.get<string>('database.username'),
-    password: config.get<string>('database.password'),
-    database: config.get<string>('database.name'),
-    entities: ['dist/**/*.entity.js'],
-    migrations: ['dist/db/migrations/*.js'],
-    namingStrategy: new SnakeNamingStrategy(),
-    synchronize: false,
-  }),
-};
