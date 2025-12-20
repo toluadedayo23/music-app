@@ -1,7 +1,6 @@
 import { MiddlewareConsumer, Module, NestModule } from '@nestjs/common';
 import { ConfigModule } from '@nestjs/config';
 import { TypeOrmModule } from '@nestjs/typeorm';
-import { TypeOrmAsyncConfig } from 'db/data-source';
 import { SeedModule } from 'db/seed/seed.module';
 import { AppController } from './app.controller';
 import { AppService } from './app.service';
@@ -16,6 +15,7 @@ import { TwoFactorModule } from './two-factor/two-factor.module';
 import { UsersModule } from './users/users.module';
 import configuration from './config/app.config';
 import { validate } from 'env.validation';
+import { TypeOrmAsyncConfig } from './config/typeorm.config';
 
 
 // const devConfig = {port: 3000};
@@ -24,7 +24,7 @@ import { validate } from 'env.validation';
 @Module({
   imports: [
     ConfigModule.forRoot({ 
-      envFilePath: [`${process.cwd()}/.env.${process.env.NODE_ENV}`],
+      envFilePath: `.env.${process.env.NODE_ENV || 'development'}`,
       isGlobal: true,
       load: [configuration],
       validate: validate
