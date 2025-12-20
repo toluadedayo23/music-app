@@ -23,6 +23,7 @@
     "migration:generate:dev": "cross-env NODE_ENV=development npm run typeorm -- migration:generate",
     "migration:generate:prod": "cross-env NODE_ENV=production npm run typeorm -- migration:generate",
     "migration:run": "npm run typeorm -- migration:run",
+    "migration:run:prod": "cross-env NODE_ENV=production npm run typeorm -- migration:run",
     "migration:revert": "npm run typeorm -- migration:revert"
   },
   "dependencies": {

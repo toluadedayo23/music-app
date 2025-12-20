@@ -1,7 +1,7 @@
 import { MigrationInterface, QueryRunner } from "typeorm";
 
-export class SpotifyDbClone21762965923290 implements MigrationInterface {
-    name = 'SpotifyDbClone21762965923290'
+export class Init1766213923048 implements MigrationInterface {
+    name = 'Init1766213923048'
 
     public async up(queryRunner: QueryRunner): Promise<void> {
         await queryRunner.query(`CREATE TABLE "artists" ("id" SERIAL NOT NULL, "user_id" integer, CONSTRAINT "REL_b6ae1e521cfeccade55e889f3d" UNIQUE ("user_id"), CONSTRAINT "PK_09b823d4607d2675dc4ffa82261" PRIMARY KEY ("id"))`);
