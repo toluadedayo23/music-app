@@ -1,6 +1,6 @@
 ### Signup user
 
-POST http://localhost:3000/auth/signup
+POST https://music-app-production-6df7.up.railway.app/auth/signup
 Content-Type: application/json
 
 {
@@ -11,7 +11,7 @@ Content-Type: application/json
 }
 
 ### Signup Artist
-POST http://localhost:3000/auth/signup/artist
+POST https://music-app-production-6df7.up.railway.app/auth/signup/artist
 Content-Type: application/json
 
 {
@@ -21,5 +21,16 @@ Content-Type: application/json
     "password": "123456"
 }
 
+### Signup Artist
+POST https://music-app-production-6df7.up.railway.app/auth/signup/artist
+Content-Type: application/json
+
+{
+    "firstName": "Kendrick",
+    "lastName": "Lamar",
+    "email": "kendricklamar@gmail.com",
+    "password": "123456"
+}
+
 ### Fetch All Artists
-GET http://localhost:3000/artists
+GET https://music-app-production-6df7.up.railway.app/artists

@@ -1,5 +1,5 @@
 ### Signup User
-POST http://localhost:3000/auth/signup
+POST https://music-app-production-6df7.up.railway.app/auth/signup
 Content-Type: application/json
 
 {
@@ -10,7 +10,7 @@ Content-Type: application/json
 }
 
 ### Signup api-key-user
-POST http://localhost:3000/auth/signup/api-key-user
+POST https://music-app-production-6df7.up.railway.app/auth/signup/api-key-user
 Content-Type: application/json
 
 {
@@ -21,7 +21,7 @@ Content-Type: application/json
 }
 
 ### Signup api-key-user
-POST http://localhost:3000/auth/signup/api-key-user
+POST https://music-app-production-6df7.up.railway.app/auth/signup/api-key-user
 Content-Type: application/json
 
 {
@@ -32,7 +32,7 @@ Content-Type: application/json
 }
 
 ### Login User
-POST http://localhost:3000/auth/login
+POST https://music-app-production-6df7.up.railway.app/auth/login
 Content-Type: application/json
 
 {
@@ -41,7 +41,7 @@ Content-Type: application/json
 }
 
 ### Login User
-POST http://localhost:3000/auth/login
+POST https://music-app-production-6df7.up.railway.app/auth/login
 Content-Type: application/json
 
 {
@@ -50,7 +50,7 @@ Content-Type: application/json
 }
 
 ### Login User
-POST http://localhost:3000/auth/login/2fa
+POST https://music-app-production-6df7.up.railway.app/auth/login/2fa
 Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOjYsImVtYWlsIjoia2VuZHJpY2tsYW1hckBnbWFpbC5jb20iLCJpczJGQVBlbmRpbmciOnRydWUsImlhdCI6MTc2MzU1MzExNCwiZXhwIjoxNzYzNTUzNDE0fQ.e-FmHexV50uTueklCLOmi0Fgwdd1aJNXhrD0URVjN1s
 Content-Type: application/json
 
@@ -59,8 +59,8 @@ Content-Type: application/json
 }
 
 ### Login User
-POST http://localhost:3000/auth/login/2fa
-Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOjYsImVtYWlsIjoia2VuZHJpY2tsYW1hckBnbWFpbC5jb20iLCJpczJGQVBlbmRpbmciOnRydWUsImlhdCI6MTc2MTkxMjQ5OSwiZXhwIjoxNzYxOTEyNzk5fQ.-5QkGgUae2BhYT1zzUBbtRLPfe664-TP9n27w-hA_UY
+POST https://music-app-production-6df7.up.railway.app/auth/login/2fa
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOjYsImVtYWlsIjoia2VuZHJpY2tlbGFtYXJAZ21haWwuY29tIiwiaXMyRkFQZW5kaW5nIjp0cnVlLCJpYXQiOjE3NjE5MTI0OTksImV4cCI6MTc2MTkxMjc5OX0.-5QkGgUae2BhYT1zzUBbtRLPfe664-TP9n27w-hA_UY
 Content-Type: application/json
 
 {
@@ -68,7 +68,7 @@ Content-Type: application/json
 }
 
 ### Refresh Token
-POST http://localhost:3000/auth/refresh
+POST https://music-app-production-6df7.up.railway.app/auth/refresh
 Content-Type: application/json
 
 {
@@ -76,5 +76,5 @@ Content-Type: application/json
 }
 
 ### Profile
-GET http://localhost:3000/profile
+GET https://music-app-production-6df7.up.railway.app/profile
 Authorization: Bearer  eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOjQsImVtYWlsIjoiam9objEyQGdtYWlsLmNvbSIsInJvbGUiOiJDVVNUT01FUiIsImZpcnN0TmFtZSI6IkpvaG4iLCJsYXN0TmFtZSI6IlBldGVyIiwiaWF0IjoxNzYxMDQ1MzcwLCJleHAiOjE3NjEwNDg5NzB9.FZ91qWlNBq602AwTTBWSN9bnCBnfNwTsE84o1KumGCc

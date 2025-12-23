@@ -1,11 +1,12 @@
-GET http://localhost:3000
+GET https://music-app-production-6df7.up.railway.app
 
 ### Fetch All Songs
-GET http://localhost:3000/songs
-Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI2OTMyNmE4M2M4NzY1M2Y2NDk2M2ZkMjYiLCJlbWFpbCI6ImpvaG4xMkBnbWFpbC5jb20iLCJyb2xlIjoiQ1VTVE9NRVIiLCJmaXJzdE5hbWUiOiJKb2huIiwibGFzdE5hbWUiOiJQZXRlciIsImlhdCI6MTc2NjA0ODIzOCwiZXhwIjoxNzY2MDUxODM4fQ.EJniV4aEFssF01AF4RkHH_Lzj1qq1LqXVpu2rmfK4Gg
+GET https://music-app-production-6df7.up.railway.app/songs
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOjIsImVtYWlsIjoia2VuZHJpY2tsYW1hckBnbWFpbC5jb20iLCJyb2xlIjoiQVJUSVNUIiwiZmlyc3ROYW1lIjoiS2VuZHJpY2siLCJsYXN0TmFtZSI6IkxhbWFyIiwiaWF0IjoxNzY2MjE0NzQ1LCJleHAiOjE3NjYyMTgzNDV9.bPKPz5q0FvTjb6TSLsWLraFJ7f0YL1MrVSTGl8XKpTo
+
 ### Create a New Song
-POST http://localhost:3000/songs
-Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOjYsImVtYWlsIjoia2VuZHJpY2tsYW1hckBnbWFpbC5jb20iLCJpczJGQVBlbmRpbmciOnRydWUsImlhdCI6MTc2MTkwNjE1OSwiZXhwIjoxNzYxOTA2NDU5fQ.az5IMevK8m25KsvOWCcTTG4VPFa2OaM_2nILrfmlfao
+POST https://music-app-production-6df7.up.railway.app/songs
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOjYsImVtYWlsIjoia2VuZHJpY2tlbGFtYXJAZ21haWwuY29tIiwiaXMyRkFQZW5kaW5nIjp0cnVlLCJpYXQiOjE3NjE5MDYxNTksImV4cCI6MTc2MTkwNjQ1OX0.az5IMevK8m25KsvOWCcTTG4VPFa2OaM_2nILrfmlfao
 Content-Type: application/json
 
 {
@@ -16,23 +17,25 @@ Content-Type: application/json
 }
 
 ### Create a New Song
-POST http://localhost:3000/songs
+POST https://music-app-production-6df7.up.railway.app/songs
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOjIsImVtYWlsIjoia2VuZHJpY2tsYW1hckBnbWFpbC5jb20iLCJyb2xlIjoiQVJUSVNUIiwiZmlyc3ROYW1lIjoiS2VuZHJpY2siLCJsYXN0TmFtZSI6IkxhbWFyIiwiaWF0IjoxNzY2MjE0NzQ1LCJleHAiOjE3NjYyMTgzNDV9.bPKPz5q0FvTjb6TSLsWLraFJ7f0YL1MrVSTGl8XKpTo
 Content-Type: application/json
 
 {
   "title": "Sing about me, I'm dying of thirst",
-  "artists": [2],
+  "artists": [1],
   "releasedDate": "2011-10-31",
   "duration": "03:45"
 }
 
 ### Create a New Song
-POST http://localhost:3000/songs
+POST https://music-app-production-6df7.up.railway.app/songs
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOjIsImVtYWlsIjoia2VuZHJpY2tsYW1hckBnbWFpbC5jb20iLCJyb2xlIjoiQVJUSVNUIiwiZmlyc3ROYW1lIjoiS2VuZHJpY2siLCJsYXN0TmFtZSI6IkxhbWFyIiwiaWF0IjoxNzY2MjE0NzQ1LCJleHAiOjE3NjYyMTgzNDV9.bPKPz5q0FvTjb6TSLsWLraFJ7f0YL1MrVSTGl8XKpTo
 Content-Type: application/json
 
 {
   "title": "The Recipe",
-  "artists": [2],
+  "artists": [1],
   "releasedDate": "2011-11-02",
   "duration": "04:02"
 }
